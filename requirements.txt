@@ -1,0 +1,12 @@
+# Database Driver
+psycopg2-binary==2.9.9
+
+# Environment Variables
+python-dotenv==1.0.1
+
+# Security & Hashing
+passlib==1.7.4
+bcrypt==4.1.2
+
+# Data Generation (Optional, for large scale seeding)
+Faker==22.0.0
